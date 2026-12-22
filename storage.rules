@@ -1,0 +1,62 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isSuperAdmin() {
+      return isSignedIn() && request.auth.token.email.lower() == 'rajeshsusambhram@gmail.com';
+    }
+
+    function isFacultyAdmin() {
+      return isSignedIn() && (
+        isSuperAdmin() ||
+        firestore.exists(/databases/ai-studio-eduvaultai-e61e272d-e8de-4723-801c-47d578449a00/documents/facultyAllowlist/$(request.auth.token.email.lower())) ||
+        firestore.exists(/databases/ai-studio-eduvaultai-e61e272d-e8de-4723-801c-47d578449a00/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isSupportedEduVaultFile() {
+      return request.resource.size > 0
+        && request.resource.size <= 25 * 1024 * 1024
+        && (
+          request.resource.contentType.matches('application/pdf') ||
+          request.resource.contentType.matches('application/msword') ||
+          request.resource.contentType.matches('application/vnd.openxmlformats-officedocument.*') ||
+          request.resource.contentType.matches('application/vnd.ms-powerpoint') ||
+          request.resource.contentType.matches('text/plain') ||
+          request.resource.contentType.matches('image/png') ||
+          request.resource.contentType.matches('image/jpeg')
+        );
+    }
+
+    match /resources/{resourceId}/{fileName} {
+      allow read: if isSignedIn();
+      allow write: if isFacultyAdmin() && isSupportedEduVaultFile();
+      allow delete: if isFacultyAdmin();
+    }
+
+    match /previews/{resourceId}/{fileName} {
+      allow read: if isSignedIn();
+      allow write: if isFacultyAdmin() && request.resource.size <= 40 * 1024 * 1024;
+      allow delete: if isFacultyAdmin();
+    }
+
+    match /submissions/{assignmentId}/{studentUid}/{fileName} {
+      allow read: if isSignedIn() && (isFacultyAdmin() || request.auth.uid == studentUid);
+      allow write: if isSignedIn()
+        && request.auth.uid == studentUid
+        && request.resource.size > 0
+        && request.resource.size <= 25 * 1024 * 1024
+        && request.resource.contentType.matches('application/pdf')
+        && fileName.matches('.*\\.[pP][dD][fF]$');
+      allow delete: if isSignedIn() && (isFacultyAdmin() || request.auth.uid == studentUid);
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

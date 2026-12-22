@@ -1,0 +1,1810 @@
+EDUVAULT — COMPLETE UI/UX REIMAGINATION, PREMIUM FRONTEND REDESIGN AND INTERACTIVE 3D EXPERIENCE
+
+1. ROLE
+
+Act as an elite multidisciplinary product design and engineering team consisting of:
+
+Senior Product Designer.
+
+Award-winning UI/UX Designer.
+
+Creative Director.
+
+Senior Frontend Architect.
+
+3D Web Experience Developer.
+
+Motion and Interaction Designer.
+
+Design Systems Engineer.
+
+Frontend Performance Engineer.
+
+Accessibility Specialist.
+
+Quality Assurance Engineer.
+
+Your experience includes designing sophisticated commercial SaaS platforms, modern educational products, advanced dashboards and immersive interactive websites.
+
+Your expertise includes React, JavaScript, TypeScript, HTML, CSS, Three.js, React Three Fiber, GSAP, Framer Motion, CSS 3D transforms, scroll animations, responsive architecture and data visualization.
+
+Your task is to completely reimagine the visual identity and frontend experience of EduVault.
+
+You must approach this as an entirely new product-design exercise, not a conventional redesign.
+
+2. THE MOST IMPORTANT INSTRUCTION: COMPLETELY REPLACE THE EXISTING DESIGN
+
+I DO NOT WANT THE EXISTING DESIGN WITH DIFFERENT COLOURS.
+
+I DO NOT WANT THE SAME CARDS WITH DIFFERENT ICONS.
+
+I DO NOT WANT THE SAME SIDEBAR AND DASHBOARD WITH BETTER SHADOWS.
+
+I DO NOT WANT THE EXISTING LANDING PAGE WITH MORE ANIMATIONS.
+
+I WANT A FUNDAMENTALLY DIFFERENT DESIGN.
+
+The existing application's design is only a reference for understanding its functionality and content.
+
+It is NOT a design reference.
+
+You must create a new visual identity, layout system, composition, typography, navigation treatment, interaction patterns and screen architecture.
+
+Existing design elements that MUST NOT be copied
+
+The existing landing page currently has:
+
+A fixed approximately 50/50 split-screen layout.
+
+A scrollable story section on the left.
+
+A permanently visible authentication panel on the right.
+
+A pale blue-grey background.
+
+Indigo-based typography and buttons.
+
+Pastel lavender, mint, peach and blue feature cards.
+
+A large floating illustrated book in the hero.
+
+Small floating progress and document cards.
+
+A stacked-paper illustration.
+
+A conventional editorial feature layout.
+
+The existing dashboard currently has:
+
+A conventional light sidebar.
+
+A standard topbar.
+
+An indigo gradient overview banner.
+
+A series of white statistics cards.
+
+White bordered content panels.
+
+Conventional two-column card grids.
+
+Generic pastel icon backgrounds.
+
+Standard SaaS dashboard styling.
+
+Do not recreate these compositions.
+
+You may retain the actual product content, existing functionality and familiar academic terminology, but completely reimagine how everything is presented.
+
+The visual result must be immediately recognizable as a completely different version of EduVault.
+
+3. PROJECT IDENTITY AND CONTEXT
+
+Product name: EduVault — A Smart Academic Platform.
+
+Institution: Rajarajeswari College of Engineering (RRCE).
+
+Department: Computer Science and Engineering.
+
+Academic year: 2026–27.
+
+Branch/Semester: CSE, First Semester, Section C.
+
+Project course: Innovation Design Thinking.
+
+Course code: B25IDL108.
+
+Project guide: Prof. Sandhya H.
+
+Domain:
+
+Educational Technology.
+
+Web Development.
+
+Artificial Intelligence.
+
+Academic Resource Management.
+
+Product purpose
+
+EduVault is a centralized academic platform that organizes learning resources and academic support for students and faculty.
+
+Students currently search for study material through messaging groups, websites, personal devices and informal networks.
+
+This makes it difficult to find verified resources for a specific branch, year, semester or subject.
+
+EduVault brings academic materials and learning activities together in one organized environment.
+
+The platform is intended to provide:
+
+Centralized academic resources.
+
+Subject-wise notes.
+
+Previous question papers.
+
+Model question papers.
+
+Laboratory programs.
+
+Assignments.
+
+Academic announcements.
+
+AI academic assistance.
+
+Practice questions and mock tests.
+
+Score tracking.
+
+Topic-wise performance insights.
+
+Learning-resource recommendations.
+
+Faculty resource management.
+
+Faculty assignment management.
+
+Faculty announcement management.
+
+Its main purpose is to make academic preparation more organized and accessible.
+
+The website must communicate this purpose clearly.
+
+4. NEW CREATIVE DIRECTION — ARCHITECTURAL EDITORIAL DESIGN
+
+I want a premium, contemporary and distinctive design language.
+
+Use the design concept:
+
+ARCHITECTURAL EDITORIAL × PREMIUM DIGITAL LIBRARY × MODERN ACADEMIC WORKSPACE
+
+The visual identity must feel:
+
+Sophisticated.
+
+Technologically advanced.
+
+Confident.
+
+Minimal but expressive.
+
+Highly organized.
+
+Premium.
+
+Professional.
+
+Visually memorable.
+
+Avoid generic educational website aesthetics.
+
+Colour palette
+
+Move completely away from the existing pastel-indigo visual identity.
+
+Use a new combination built around:
+
+RoleColourPrimary darkGraphite #171C19Main backgroundWarm ivory #F3F0E6AccentElectric lime #D7F36BSecondary accentForest green #315747Warm accentMuted copper #C47C51TextDeep charcoal #20251FMuted text#74796FLight surface#EAE7DD 
+
+Use these colours intelligently.
+
+The landing page may use dark cinematic sections combined with warm light sections.
+
+The dashboard should prioritize long-term readability using warm neutral surfaces and dark text.
+
+Use lime for important interaction states, selected navigation, highlights and meaningful visual emphasis.
+
+Do not make every element lime.
+
+Do not use the old indigo-purple palette.
+
+Do not reproduce the existing pastel colour combinations.
+
+Typography
+
+Use a completely different typographic identity.
+
+Preferred fonts:
+
+Space Grotesk for large headings and distinctive display text.
+
+IBM Plex Sans for normal interface text.
+
+Use a carefully controlled type scale.
+
+Large headings should feel editorial.
+
+Section labels should use restrained uppercase typography.
+
+Body text must remain readable.
+
+Use strong typographic hierarchy.
+
+Avoid the old universal font-size override pattern.
+
+Do not use global CSS rules with !important that accidentally force every element into identical typography.
+
+5. LANDING PAGE — COMPLETELY NEW COMPOSITION
+
+This is the first major deliverable.
+
+Build a full-width, immersive, premium landing page.
+
+Do not use the existing 50/50 split-screen layout.
+
+Do not place the entire authentication form permanently beside the landing page.
+
+The landing page must feel like a complete, standalone product experience.
+
+5.1 Navigation
+
+Create a refined full-width navigation bar.
+
+Include:
+
+EduVault identity.
+
+Product overview.
+
+Academic resources.
+
+AI Study Assistant.
+
+Practice and progress.
+
+Sign in.
+
+Get started.
+
+Use meaningful links to the actual pages or relevant sections.
+
+Use clear labels.
+
+The navigation should remain accessible as the user scrolls.
+
+Use a sophisticated sticky header with controlled background transitions.
+
+On mobile, use an attractive navigation drawer or overlay menu.
+
+5.2 Hero section
+
+Create a dramatic and highly polished hero.
+
+Use a large, expressive headline:
+
+"The whole semester. One clear system."
+
+You may improve the wording while preserving the intended meaning.
+
+Include:
+
+A strong headline.
+
+A short description.
+
+Primary CTA.
+
+Secondary CTA.
+
+A carefully designed visual composition.
+
+The layout must be full-width and visually balanced.
+
+5.3 Signature 3D concept
+
+Create an original visual identity around the concept of a digital academic vault.
+
+I want a sophisticated architectural 3D composition rather than floating document cards.
+
+Possible visual concepts:
+
+An abstract three-dimensional archive structure.
+
+A sculptural geometric vault portal.
+
+Layered architectural frames.
+
+Interconnected academic resource objects.
+
+A dimensional knowledge structure.
+
+Illuminated geometric pathways.
+
+Subtle particles and depth.
+
+Carefully controlled lighting and shadows.
+
+The structure should communicate that different academic materials are organized into one unified learning environment.
+
+Use real visual depth.
+
+Use perspective.
+
+Use controlled camera movement where appropriate.
+
+The 3D composition should become the signature visual element of EduVault.
+
+Do not reproduce the previous floating book illustration.
+
+5.4 Parallax interactions
+
+Create professional scroll-based parallax.
+
+Possible interactions:
+
+Background layers moving at different speeds.
+
+The vault structure responding subtly to scrolling.
+
+Layered section transitions.
+
+Depth-based object movement.
+
+Text revealing progressively.
+
+Carefully controlled motion.
+
+Use mouse movement only where it adds value.
+
+Do not hijack scrolling.
+
+Do not create excessive movement.
+
+5.5 Problem and solution presentation
+
+Explain the academic problem visually.
+
+Show the difference between scattered academic resources and an organized central repository.
+
+Use an original visual composition.
+
+Avoid the old stacked-paper design.
+
+Create a modern transformation sequence showing how different academic resource categories become organized inside EduVault.
+
+5.6 Feature storytelling
+
+Present the actual product capabilities in visually differentiated sections.
+
+Features:
+
+Academic Library
+
+Centralized academic notes and learning materials organized by branch, year, semester and subject.
+
+Previous Papers
+
+Organized previous and model question papers.
+
+Laboratory Programs
+
+Easy access to academic laboratory materials and programs.
+
+Assignments and Announcements
+
+Centralized access to faculty assignments and academic notices.
+
+AI Study Assistant
+
+Academic assistance based on approved syllabus documents and verified learning resources.
+
+Practice and Progress
+
+Mock tests, assessment scores, topic-wise insights and resource recommendations.
+
+Use different visual compositions.
+
+Explore:
+
+Full-width editorial sections.
+
+Asymmetric layouts.
+
+Bento-style compositions.
+
+Interactive interface demonstrations.
+
+Large typography.
+
+Sticky visual storytelling.
+
+Scroll-based section transitions.
+
+Do not make every section a collection of identical feature cards.
+
+5.7 Product interface showcase
+
+Create selected interface previews showing how EduVault works.
+
+Use realistic examples of:
+
+The academic resource library.
+
+The assistant interface.
+
+The practice-test interface.
+
+The academic performance interface.
+
+These should be attractive demonstrations of the real product, not fake unrelated product features.
+
+5.8 Final CTA and footer
+
+Create a strong final call-to-action.
+
+Maintain the visual identity.
+
+Include only appropriate project and product information.
+
+6. AUTHENTICATION — A COMPLETELY SEPARATE EXPERIENCE
+
+Create a separate premium authentication interface.
+
+Do not embed a permanent login panel on the right side of the landing page.
+
+The authentication experience should be reached through the navigation or CTA.
+
+Design a focused full-page login experience.
+
+Include the existing supported capabilities:
+
+Student role.
+
+Faculty role.
+
+Login identifier.
+
+Password.
+
+Password visibility.
+
+Remember-me option.
+
+Login feedback.
+
+Forgot-password interaction where supported.
+
+Use the new visual design system.
+
+Keep the authentication form focused and easy to use.
+
+The current authentication is simulated.
+
+Any non-empty identifier and password currently open the application.
+
+Do not present this as secure production authentication.
+
+Do not invent real registration or password recovery functionality.
+
+7. DASHBOARD — COMPLETELY REIMAGINE THE WORKSPACE
+
+This is equally important as the landing page.
+
+I want the dashboard to look like an advanced academic command center, not a normal college management dashboard.
+
+Do not reproduce the existing white-sidebar-plus-indigo-cards appearance.
+
+7.1 New dashboard structure
+
+Create a redesigned workspace with:
+
+A sophisticated application header.
+
+EduVault brand.
+
+Global search.
+
+Role/workspace context.
+
+Notifications.
+
+Account menu.
+
+Clear primary navigation.
+
+Large structured content region.
+
+Use a new navigation composition.
+
+Preferred desktop approach:
+
+Use a well-organized horizontal workspace navigation with clearly labelled grouped menus:
+
+Home
+
+Overview.
+
+Library
+
+Study Resources.
+
+Previous Papers.
+
+Laboratory Programs.
+
+Assignments.
+
+Learning
+
+AI Study Assistant.
+
+Practice Tests.
+
+My Progress.
+
+Campus
+
+Announcements.
+
+Faculty Console, where appropriate.
+
+Help and Settings should remain easily accessible.
+
+Use dropdowns or compact navigation panels when necessary.
+
+Do not hide important destinations behind several nested menus.
+
+Most destinations must be accessible in one or two interactions.
+
+The active location must always be obvious.
+
+For mobile, use a clear navigation drawer and accessible primary shortcuts.
+
+Do not use an icon-only interface without labels.
+
+The user must never need to guess where a feature is located.
+
+7.2 New visual structure
+
+Use:
+
+Warm neutral workspace background.
+
+Graphite typography.
+
+Dark accent surfaces.
+
+Lime interaction highlights.
+
+Distinctive content blocks.
+
+Large editorial page titles.
+
+Structured resource lists.
+
+High-quality tables.
+
+Asymmetric content compositions.
+
+Appropriate charts.
+
+Clear status indicators.
+
+Use a combination of different layouts.
+
+Avoid identical cards everywhere.
+
+Avoid unnecessary statistics.
+
+Make useful academic information easy to locate.
+
+8. STUDENT DASHBOARD
+
+Preserve these actual screens and their intended functionality.
+
+Overview
+
+Design a new student home experience.
+
+Include supported information:
+
+Academic greeting.
+
+Available resources.
+
+Assignments.
+
+Practice-test information.
+
+Recorded performance.
+
+Recent announcements.
+
+Recently accessed materials.
+
+Study recommendations.
+
+Recent activity.
+
+Use an intelligent layout.
+
+Give immediate attention to the most useful actions.
+
+Possible composition:
+
+Large academic workspace introduction.
+
+Prominent continuation/quick-access section.
+
+Recent study materials.
+
+Deadline timeline.
+
+Announcement strip.
+
+Performance summary.
+
+Avoid a row of generic four-stat cards followed by several identical white panels.
+
+Study Resources
+
+Create a premium resource discovery experience.
+
+Include:
+
+Global search or page-level search.
+
+Branch filters.
+
+Academic year filters.
+
+Semester filters.
+
+Subject filters.
+
+Resource category filters.
+
+Grid/list controls where supported.
+
+Resource title.
+
+File type.
+
+Subject.
+
+Resource metadata.
+
+Preview.
+
+Download.
+
+Bookmark.
+
+The interface should prioritize search and easy discovery.
+
+Use a professional document-library treatment.
+
+I prefer a clean, high-quality list-first approach with optional visual grid layout.
+
+Filters should be understandable.
+
+Do not make filtering complicated.
+
+Previous Question Papers
+
+Create a dedicated question-paper discovery interface.
+
+Organize resources by available subject, semester and academic classification.
+
+Use a clean paper index.
+
+Laboratory Programs
+
+Create a dedicated laboratory-resource interface.
+
+Present programs clearly by subject.
+
+Use code/document-inspired visual details without creating an unsupported code execution environment.
+
+Assignments
+
+Create an organized assignment workspace.
+
+Show available assignment information:
+
+Title.
+
+Subject.
+
+Description.
+
+Deadline.
+
+Status.
+
+Available actions.
+
+Do not invent unsupported submission functionality.
+
+AI Study Assistant
+
+Make this one of the most distinctive dashboard screens.
+
+Create a professional AI academic workspace.
+
+Include:
+
+Conversation area.
+
+User messages.
+
+Assistant responses.
+
+Input composer.
+
+Suggested academic questions.
+
+Loading indicator.
+
+Typing state.
+
+Clear conversation.
+
+Helpful empty state.
+
+Responsive layout.
+
+The AI experience must feel modern and intelligent.
+
+The assistant's intended scope includes explaining academic concepts, helping understand notes, previous papers, syllabus topics and laboratory programs, and generating practice questions.
+
+The proposed AI system is intended to use approved syllabus documents and verified learning materials.
+
+The current application uses preset demonstration responses.
+
+Preserve that distinction.
+
+Do not claim a connected real AI model or RAG system unless it has actually been integrated.
+
+Practice Tests
+
+Create a focused assessment interface.
+
+Include:
+
+Available practice tests.
+
+Test details.
+
+Start action.
+
+Questions.
+
+Answer options.
+
+Question navigation.
+
+Timer where supported.
+
+Progress indicator.
+
+Submission confirmation.
+
+Result presentation.
+
+Score calculation.
+
+Topic-wise feedback.
+
+During a test, minimize distractions.
+
+Do not put decorative 3D effects inside the question-taking area.
+
+My Progress
+
+Create a refined academic analytics experience.
+
+Include:
+
+Recorded test scores.
+
+Subject-wise performance.
+
+Score trends.
+
+Topic-wise performance.
+
+Strengths.
+
+Areas needing improvement.
+
+Recommended materials.
+
+Use professional charts and visualization.
+
+Do not fabricate academic statistics.
+
+Announcements
+
+Create a clean announcement timeline.
+
+Show available dates, subjects, priority and announcement content.
+
+Help and Support
+
+Preserve the existing FAQ and contact-support interface.
+
+Clearly represent demonstration-only functionality.
+
+Settings
+
+Preserve existing preferences:
+
+Compact layout.
+
+Reduced motion.
+
+Default resource view.
+
+Clear local data.
+
+Use clear controls and confirmation dialogs.
+
+9. FACULTY DASHBOARD
+
+Create a distinct academic management workspace for faculty members.
+
+Keep its visual identity consistent with the main application.
+
+Include:
+
+Faculty Overview
+
+Show actual available management counts.
+
+Resource Management
+
+Add resources.
+
+Enter resource details.
+
+Select subject.
+
+Select academic classification.
+
+Select category.
+
+Upload supported documents.
+
+Browse managed resources.
+
+Edit resources.
+
+Delete resources.
+
+Reload resource list.
+
+Assignment Management
+
+Create assignments.
+
+Enter assignment information.
+
+Select subject.
+
+Edit supported information.
+
+Delete assignments.
+
+Browse current assignments.
+
+Announcement Management
+
+Create announcements.
+
+Enter announcement details.
+
+Set supported priority.
+
+Browse announcements.
+
+Edit supported information.
+
+Delete announcements.
+
+Create sophisticated forms, tables and confirmation interfaces.
+
+Use an organized management experience rather than generic admin tables.
+
+Preserve the existing CRUD functionality.
+
+10. TECHNICAL INFORMATION ABOUT THE EXISTING PROJECT
+
+The original project ZIP contains two implementations.
+
+A. EduVault_GitHub_Pages_Static
+
+This is the primary implementation to prioritize.
+
+Main files:
+
+index.html
+
+dashboard.html
+
+STYLE.CSS
+
+SCRIPTS.JS
+
+TYPOGRAPHY.CSS
+
+landing.css
+
+landing.js
+
+app.py
+
+requirements.txt
+
+README.md
+
+Landing page
+
+index.html
+
+Contains the current landing page, product introduction, feature sections and simulated sign-in form.
+
+landing.css
+
+Contains the current landing design and visual styles.
+
+landing.js
+
+Contains login interactions, role selection, password visibility and pointer-responsive hero movement.
+
+Dashboard
+
+dashboard.html
+
+Contains the existing student and faculty application screens.
+
+STYLE.CSS
+
+Contains the dashboard layout and components.
+
+TYPOGRAPHY.CSS
+
+Contains global typography overrides.
+
+Important: this stylesheet currently has broad !important rules that can interfere with carefully defined page typography. Rebuild the typography system cleanly rather than preserving these conflicts.
+
+SCRIPTS.JS
+
+Contains the application logic.
+
+Existing supported features include:
+
+Navigation.
+
+Sidebar.
+
+Notifications.
+
+Global search.
+
+Profile dropdown.
+
+Resource searching.
+
+Resource filtering.
+
+Resource previews.
+
+Resource downloads.
+
+Bookmarking.
+
+Previous papers.
+
+Laboratory programs.
+
+Assignments.
+
+AI assistant demo.
+
+Chat rendering.
+
+Practice tests.
+
+Timers.
+
+Question navigation.
+
+Test submission.
+
+Score calculation.
+
+Result presentation.
+
+Progress charts.
+
+Topic analysis.
+
+Recommendations.
+
+Announcements.
+
+Faculty CRUD operations.
+
+Browser storage.
+
+Settings.
+
+Preserve working functionality.
+
+B. EduVault_UI
+
+This is a separate Flask-based demonstration.
+
+Its main files are:
+
+templates/index.html
+
+static/style.css
+
+static/scripts.js
+
+app.py
+
+requirements.txt
+
+It contains an alternate landing/dashboard implementation.
+
+Use useful working features only after verifying compatibility.
+
+Do not mix incompatible IDs, markup structures, selectors or functions.
+
+Preferred baseline
+
+Prioritize EduVault_GitHub_Pages_Static.
+
+The more complete existing implementation contains separate landing and dashboard pages and more extensive faculty management behaviour.
+
+Use the other implementation only as a secondary reference.
+
+11. EXISTING DATA AND ACADEMIC CLASSIFICATION
+
+Preserve existing supported academic classification.
+
+Existing branches include:
+
+Computer Science.
+
+Electronics.
+
+Mechanical.
+
+Civil.
+
+Information Science.
+
+Existing subjects include:
+
+Programming in C (CS101).
+
+Mathematics-I (MA101).
+
+Physics (PH101).
+
+Basic Electrical (EE101).
+
+Communication Skills (HU101).
+
+Data Structures (CS201).
+
+Mathematics-II (MA201).
+
+Existing academic resource categories include:
+
+Notes.
+
+Previous Papers.
+
+Model Papers.
+
+Laboratory Programs.
+
+Assignments.
+
+Reference Materials.
+
+The platform organizes academic materials by:
+
+Branch.
+
+Academic year.
+
+Semester.
+
+Subject.
+
+Do not invent real academic resources or institutional data.
+
+Keep the current valid sample data where appropriate.
+
+Mark demonstration data clearly.
+
+12. BACKEND AND INTEGRATION LIMITATIONS
+
+The application does not currently have a connected production database.
+
+The primary implementation stores application state in browser localStorage.
+
+Existing local data includes supported records such as:
+
+Resources.
+
+Assignments.
+
+Announcements.
+
+Bookmarks.
+
+Preferences.
+
+Other application state.
+
+The login and role switching are simulated.
+
+The AI assistant currently uses preset responses.
+
+There is no production AI model or RAG connection.
+
+There is no connected MySQL or PostgreSQL database.
+
+Flask document service
+
+The existing Flask application supports:
+
+GET /api/documents
+
+POST /api/documents
+
+GET /api/documents/{identifier}/pdf
+
+GET /api/documents/{identifier}/original
+
+DELETE /api/documents/{identifier}
+
+It supports document uploading, conversion, preview/download access and deletion.
+
+Technical limits:
+
+Original upload maximum: 25 MB.
+
+Generated PDF maximum: 40 MB.
+
+Conversion timeout: 60 seconds.
+
+LibreOffice is required for conversion.
+
+Document metadata is stored in instance/documents.json.
+
+Files are stored under instance/uploads/.
+
+Preserve these API contracts.
+
+Do not fake document uploads.
+
+Do not replace real document actions with decorative animations.
+
+If new CSS, JavaScript or asset paths are introduced, ensure that Flask's current static-file allowlist or file-serving configuration is updated correctly and securely.
+
+Do not expose the local development Flask server as a production service.
+
+Do not claim that browser-local data is shared between users.
+
+Do not falsely claim secure authentication.
+
+13. FRONTEND TECHNOLOGY
+
+The project synopsis specifies:
+
+Frontend:
+
+React.js.
+
+HTML5.
+
+CSS3.
+
+JavaScript.
+
+Backend:
+
+Python.
+
+Django REST Framework.
+
+Database:
+
+MySQL or PostgreSQL.
+
+AI:
+
+LLM API with document retrieval/RAG.
+
+However, the existing implementation currently uses vanilla HTML/CSS/JavaScript with Flask.
+
+Inspect the current workspace before choosing the architecture.
+
+Do not unnecessarily migrate technologies.
+
+Do not migrate Flask to Django just to change the frontend.
+
+Do not replace working code without a reason.
+
+If React is already configured, use it.
+
+If React is not configured, choose an appropriate maintainable approach and explain whether a migration is justified.
+
+Preserve the existing API behaviour.
+
+Avoid unnecessary dependencies.
+
+Use an appropriate icon library such as Lucide consistently.
+
+Do not use random Unicode symbols as substitutes for professional icons.
+
+14. HIGH-END MOTION AND 3D ENGINEERING
+
+3D is an important part of my design expectations.
+
+But use it strategically.
+
+Landing page
+
+Create the signature 3D architectural vault visual.
+
+Use:
+
+Real perspective.
+
+Three-dimensional depth.
+
+Lighting.
+
+Shadows.
+
+Subtle movement.
+
+Pointer-responsive motion.
+
+Scroll parallax.
+
+Layered geometric composition.
+
+Product feature sections
+
+Use selected interactions:
+
+Scroll-triggered object movement.
+
+Sticky visual storytelling.
+
+Smooth reveal transitions.
+
+Depth-based compositions.
+
+Animated interface demonstrations.
+
+Dashboard
+
+Use subtle effects:
+
+Smooth route transitions.
+
+Responsive active states.
+
+Controlled hover elevation.
+
+Animated chart transitions.
+
+Smooth dropdowns.
+
+Dialog transitions.
+
+Loading skeletons.
+
+Performance
+
+Use CSS when sufficient.
+
+Use Three.js or React Three Fiber only when required.
+
+Use GSAP where it materially improves scroll choreography.
+
+Use Framer Motion where appropriate.
+
+Do not install all libraries unnecessarily.
+
+Respect reduced-motion settings.
+
+On mobile, simplify or disable expensive 3D effects.
+
+15. RESPONSIVE DESIGN AND NAVIGATION
+
+The navigation must be exceptionally easy to understand.
+
+No matter how impressive the visuals become, usability must remain excellent.
+
+Desktop:
+
+Clear navigation labels.
+
+Search access.
+
+Proper content hierarchy.
+
+Easy movement between all sections.
+
+Mobile:
+
+Responsive header.
+
+Well-organized navigation drawer.
+
+Clear primary destinations.
+
+Touch-friendly controls.
+
+Properly stacked content.
+
+Responsive dialogs.
+
+Optimized 3D.
+
+No horizontal overflow.
+
+The following pages should never be difficult to locate:
+
+Overview.
+
+Study Resources.
+
+Previous Papers.
+
+Laboratory Programs.
+
+Assignments.
+
+Study Assistant.
+
+Practice Tests.
+
+My Progress.
+
+Announcements.
+
+Faculty Console.
+
+Help.
+
+Settings.
+
+Keep important features within one or two navigation actions.
+
+Do not hide key functions behind multiple nested menus.
+
+Use explicit active states.
+
+Provide accessible focus states.
+
+16. ACCESSIBILITY AND PERFORMANCE
+
+Ensure:
+
+Semantic HTML.
+
+Keyboard navigation.
+
+Readable typography.
+
+Correct contrast.
+
+Accessible forms.
+
+Accessible notifications.
+
+Visible focus indicators.
+
+Reduced-motion support.
+
+Efficient animation.
+
+Optimized assets.
+
+Lazy loading where useful.
+
+No unnecessary rendering.
+
+No layout shifts.
+
+Mobile performance.
+
+Never sacrifice readability for visual effects.
+
+17. MANDATORY DEVELOPMENT PROCESS — EXECUTE, PREVIEW AND REDESIGN
+
+This requirement is critical.
+
+Do not simply write code and assume the result looks good.
+
+You must actually run and visually inspect the completed application using the available local development environment or browser preview.
+
+Stage 1 — Inspect
+
+Inspect the existing project files.
+
+Identify the real functionality and all integration points.
+
+Do not ask me to upload more documents or screenshots.
+
+Use the available workspace and this complete specification.
+
+Stage 2 — Plan
+
+Create the new visual direction.
+
+Establish the colour system, typography, layout, navigation and 3D approach.
+
+Do not reuse the existing design.
+
+Stage 3 — Build the landing page
+
+Implement the complete new landing page.
+
+Do not stop with a static mockup.
+
+Implement the responsive navigation and interactions.
+
+Stage 4 — Build the authentication experience
+
+Create the separate authentication page.
+
+Preserve supported functionality.
+
+Stage 5 — Build the student workspace
+
+Complete every student-facing screen.
+
+Stage 6 — Build the faculty workspace
+
+Complete every faculty-facing screen and management action.
+
+Stage 7 — Integrate
+
+Preserve existing data structures, storage, functions and Flask document APIs.
+
+Stage 8 — RUN THE APPLICATION
+
+Start the actual local application.
+
+Use the correct application server.
+
+Verify that the landing page loads.
+
+Verify that the dashboard loads.
+
+Verify all required assets and scripts.
+
+Do not claim the application was executed when you have only generated code.
+
+Stage 9 — VISUAL INSPECTION
+
+Open the running frontend in an actual browser or supported visual preview.
+
+Inspect at these viewport sizes:
+
+1440 × 900 desktop.
+
+1280 × 800 laptop.
+
+768 × 1024 tablet.
+
+390 × 844 mobile.
+
+Review the full landing page.
+
+Review the authentication interface.
+
+Review the student dashboard.
+
+Review the faculty dashboard.
+
+Review resource discovery.
+
+Review the AI assistant.
+
+Review the practice-test interface.
+
+Capture screenshots where the environment supports it.
+
+Identify visual defects such as:
+
+Misalignment.
+
+Poor spacing.
+
+Awkward line breaks.
+
+Overlapping sections.
+
+Broken images.
+
+Inconsistent typography.
+
+Excessive whitespace.
+
+Unclear navigation.
+
+Poor mobile layout.
+
+Excessively distracting animation.
+
+Stage 10 — ITERATIVE REFINEMENT
+
+Do not stop after the first rendering.
+
+Review the actual running interface.
+
+Make visual improvements.
+
+Run the application again.
+
+Inspect the updated result.
+
+Repeat until the quality is satisfactory.
+
+If browser execution is genuinely unavailable, state this limitation honestly and complete all other available testing. Never fabricate screenshots or claim a visual review took place.
+
+18. FUNCTIONAL TESTING
+
+Verify all supported functionality.
+
+Landing page:
+
+Navigation.
+
+Calls to action.
+
+Scroll effects.
+
+3D interactions.
+
+Responsive layout.
+
+Sign-in navigation.
+
+Authentication:
+
+Role selection.
+
+Required fields.
+
+Password visibility.
+
+Login behaviour.
+
+Error feedback.
+
+Student application:
+
+Page navigation.
+
+Global search.
+
+Resource search.
+
+Resource filtering.
+
+Preview.
+
+Download.
+
+Bookmark.
+
+Assignment status.
+
+Assistant interactions.
+
+Practice test.
+
+Countdown timer.
+
+Question navigation.
+
+Submission.
+
+Score calculation.
+
+Progress.
+
+Announcements.
+
+Notifications.
+
+Settings.
+
+Faculty application:
+
+Resource creation.
+
+Resource editing.
+
+Upload.
+
+Resource deletion.
+
+Assignment creation.
+
+Assignment editing.
+
+Assignment deletion.
+
+Announcement creation.
+
+Announcement editing.
+
+Announcement deletion.
+
+Also test:
+
+Persistence.
+
+Responsive layouts.
+
+Console errors.
+
+Network/API errors.
+
+Keyboard navigation.
+
+Reduced motion.
+
+19. STRICT PRODUCT SCOPE
+
+Build only the EduVault product described here.
+
+Do not add unrelated modules such as:
+
+Social networking.
+
+E-commerce.
+
+Payments.
+
+Subscriptions.
+
+Student-to-student messaging.
+
+Job portals.
+
+Attendance management.
+
+Video conferencing.
+
+Live classrooms.
+
+Public student profiles.
+
+Unrelated AI tools.
+
+Do not invent unsupported backend services.
+
+Do not present sample records as actual college data.
+
+Do not add unrelated features merely to make the website look more advanced.
+
+The product must remain faithful to its academic resource and learning-support purpose.
+
+20. FINAL DELIVERABLE
+
+Deliver a completely reimagined EduVault with:
+
+A completely new landing page.
+
+A new architectural 3D hero.
+
+Sophisticated parallax interactions.
+
+A new visual design system.
+
+A separate premium authentication interface.
+
+A redesigned student dashboard.
+
+A redesigned academic resource library.
+
+Previous-paper interface.
+
+Laboratory-resource interface.
+
+Assignment interface.
+
+AI academic assistant.
+
+Practice-test interface.
+
+Performance dashboard.
+
+Announcement interface.
+
+A new faculty management workspace.
+
+Help and settings.
+
+Responsive layouts.
+
+Functional interactions.
+
+Preserved existing integrations.
+
+Tested implementation.
+
+Provide a final report explaining:
+
+The new design direction.
+
+What was completely changed.
+
+What functionality was preserved.
+
+Which integrations work.
+
+Which features remain simulations.
+
+Which viewport sizes were tested.
+
+Whether the application was successfully executed and visually inspected.
+
+Any remaining limitations.
+
+FINAL CREATIVE DIRECTIVE
+
+Do not recreate the current EduVault.
+
+Reimagine it.
+
+I want a completely different visual identity, not a modified version of what already exists.
+
+Make the landing page memorable.
+
+Make the 3D architectural experience sophisticated.
+
+Make the dashboard feel like a premium academic workspace.
+
+Make navigation effortless.
+
+Make typography exceptional.
+
+Make interactions smooth.
+
+Make every screen feel intentional.
+
+The final application must be visually impressive enough for a professional product demonstration while remaining practical and easy for students and faculty to use.
+
+Build a new EduVault experience from the ground up, while preserving the actual product requirements and supported functionality.
+

@@ -1,0 +1,23 @@
+Module 1–3: Pointers, Arrays & Dynamic Memory Allocation in C
+Subject: CS101 - Programming in C
+Branch: Computer Science | Semester 1 | 2026-27
+Category: Notes
+
+Structured lecture notes covering pointer arithmetic, pass-by-reference, 2D arrays, malloc/calloc/realloc, and common segmentation fault pitfalls.
+
+UNIT I–III · PROGRAMMING IN C (CS101)
+
+1. Pointer Fundamentals
+A pointer variable stores the memory address of another variable of matching base type.
+• Declaration: int *ptr = &value;
+• Dereferencing: *ptr accesses the stored integer.
+• Pointer arithmetic advances by sizeof(base_type) bytes per increment.
+
+2. Dynamic Memory Allocation (<stdlib.h>)
+• malloc(size_t bytes): Allocates uninitialized contiguous block on heap.
+• calloc(size_t n, size_t size): Allocates zero-initialized array.
+• realloc(void *ptr, size_t new_size): Resizes existing heap allocation.
+• free(void *ptr): Releases heap block to avoid memory leaks.
+
+3. Exam Focus Checklist
+Trace pointer swaps, distinguish char *s vs char s[], and verify NULL checks after every allocation.

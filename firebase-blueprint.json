@@ -1,0 +1,399 @@
+{
+  "entities": {
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Verified faculty and administrator access registry.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "grantedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "grantedBy", "createdAt", "updatedAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user account profile and institutional role.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "role": { "type": "string", "enum": ["student", "faculty", "admin"] },
+        "branch": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "semester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "usn": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "displayName", "role", "branch", "semester", "createdAt", "updatedAt"]
+    },
+    "AssignmentState": {
+      "title": "AssignmentState",
+      "description": "Per-student completion state for an assignment.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "assignmentId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": { "type": "string", "enum": ["Pending", "In Progress", "Completed"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "assignmentId", "status", "updatedAt"]
+    },
+    "AssignmentSubmission": {
+      "title": "AssignmentSubmission",
+      "description": "Student PDF submission for an assignment and faculty review status.",
+      "type": "object",
+      "properties": {
+        "assignmentId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "assignmentTitle": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "subjectCode": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "studentUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "studentName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "studentEmail": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "studentBranch": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "studentSemester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "fileName": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "fileSizeBytes": { "type": "number" },
+        "fileSizeLabel": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "storagePath": { "type": "string", "minLength": 10, "maxLength": 400 },
+        "downloadUrl": { "type": "string", "minLength": 8, "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["Submitted", "Completed"] },
+        "submittedNote": { "type": "string", "maxLength": 1000 },
+        "facultyFeedback": { "type": "string", "maxLength": 1000 },
+        "reviewedByUid": { "type": "string", "maxLength": 128 },
+        "reviewedByName": { "type": "string", "maxLength": 120 },
+        "submittedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "completedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["assignmentId", "assignmentTitle", "subjectCode", "studentUid", "studentName", "studentEmail", "studentBranch", "studentSemester", "fileName", "fileSizeBytes", "fileSizeLabel", "storagePath", "downloadUrl", "status", "submittedAt", "updatedAt"]
+    },
+    "ReadNotice": {
+      "title": "ReadNotice",
+      "description": "Tracks read status of a campus announcement per user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "announcementId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "readAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "announcementId", "readAt"]
+    },
+    "AppSetting": {
+      "title": "AppSetting",
+      "description": "Global EduVault academic institution metadata and prompts.",
+      "type": "object",
+      "properties": {
+        "productName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "subtitle": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "institution": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "department": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "academicYear": { "type": "string", "minLength": 4, "maxLength": 20 },
+        "cohort": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "courseTitle": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "courseCode": { "type": "string", "minLength": 2, "maxLength": 30 },
+        "guide": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "suggestedPrompts": { "type": "array", "maxLength": 12 },
+        "defaultAiModel": { "type": "string", "enum": ["gemini-4-hydrogen", "gemini-3.5-flash-lite", "gemini-helium", "gemini-4-neon", "gemini-4-carbon"] },
+        "fastAiModel": { "type": "string", "enum": ["gemini-3.5-flash-lite", "gemini-helium"] },
+        "aiEnabled": { "type": "boolean" },
+        "seeded": { "type": "boolean" },
+        "updatedBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productName", "subtitle", "institution", "department", "academicYear", "cohort", "courseTitle", "courseCode", "guide", "suggestedPrompts", "seeded", "updatedBy", "updatedAt"]
+    },
+    "Branch": {
+      "title": "Branch",
+      "description": "Academic engineering department or branch.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "code": { "type": "string", "minLength": 2, "maxLength": 16 },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "code", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "Curriculum subject mapped to branches and semesters.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "semester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "branches": { "type": "array", "maxLength": 10 },
+        "credits": { "type": "number" },
+        "createdBy": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["code", "name", "semester", "branches", "credits", "createdBy", "createdAt", "updatedAt"]
+    },
+    "Resource": {
+      "title": "Resource",
+      "description": "Academic study material, question paper, lab program, or uploaded file.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 220 },
+        "branch": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "academicYear": { "type": "string", "minLength": 4, "maxLength": 24 },
+        "semester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "subjectCode": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "category": { "type": "string", "enum": ["Notes", "Previous Papers", "Model Papers", "Laboratory Programs", "Assignments", "Reference Materials"] },
+        "fileType": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "fileSizeBytes": { "type": "number" },
+        "fileSizeLabel": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "originalFilename": { "type": "string", "maxLength": 200 },
+        "mimeType": { "type": "string", "maxLength": 120 },
+        "storagePath": { "type": "string", "maxLength": 400 },
+        "downloadUrl": { "type": "string", "maxLength": 1000 },
+        "previewPdfStoragePath": { "type": "string", "maxLength": 400 },
+        "previewPdfUrl": { "type": "string", "maxLength": 1000 },
+        "previewAvailable": { "type": "boolean" },
+        "conversionStatus": { "type": "string", "enum": ["native-pdf", "converted", "original-only", "inline-text"] },
+        "uploadedByUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uploadedByName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "previewContent": { "type": "string", "maxLength": 16000 },
+        "codeSnippet": { "type": "string", "maxLength": 24000 },
+        "codeLanguage": { "type": "string", "maxLength": 20 },
+        "isDemoSample": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "branch", "academicYear", "semester", "subjectCode", "subjectName", "category", "fileType", "fileSizeLabel", "previewAvailable", "conversionStatus", "uploadedByUid", "uploadedByName", "description", "previewContent", "isDemoSample", "createdAt", "updatedAt"]
+    },
+    "Assignment": {
+      "title": "Assignment",
+      "description": "Faculty-published assignment deliverable.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "subjectCode": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "branch": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "semester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "dueDate": { "type": "string", "minLength": 4, "maxLength": 32 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "facultyName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "linkedResourceId": { "type": "string", "maxLength": 128 },
+        "createdByUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "isDemoSample": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "subjectCode", "subjectName", "branch", "semester", "dueDate", "description", "facultyName", "createdByUid", "isDemoSample", "createdAt", "updatedAt"]
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Department or course announcement.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "subjectCode": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "priority": { "type": "string", "enum": ["Urgent", "Important", "General"] },
+        "publishedAt": { "type": "string", "minLength": 4, "maxLength": 32 },
+        "author": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "content": { "type": "string", "minLength": 2, "maxLength": 4000 },
+        "createdByUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "isDemoSample": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "subjectCode", "subjectName", "priority", "publishedAt", "author", "content", "createdByUid", "isDemoSample", "createdAt", "updatedAt"]
+    },
+    "PracticeTest": {
+      "title": "PracticeTest",
+      "description": "Timed practice assessment with multiple-choice questions.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "subjectCode": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "semester": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "durationMinutes": { "type": "number" },
+        "description": { "type": "string", "maxLength": 1500 },
+        "questions": { "type": "array", "maxLength": 50 },
+        "createdByUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "subjectCode", "subjectName", "semester", "durationMinutes", "description", "questions", "createdByUid", "createdAt", "updatedAt"]
+    },
+    "TestAttempt": {
+      "title": "TestAttempt",
+      "description": "Completed practice test score record owned by a student.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "testId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "testTitle": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "subjectCode": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "score": { "type": "number" },
+        "totalQuestions": { "type": "number" },
+        "percentage": { "type": "number" },
+        "durationSecondsUsed": { "type": "number" },
+        "completedAt": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "topicBreakdown": { "type": "array", "maxLength": 20 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "testId", "testTitle", "subjectCode", "subjectName", "score", "totalQuestions", "percentage", "durationSecondsUsed", "completedAt", "topicBreakdown", "createdAt"]
+    },
+    "Bookmark": {
+      "title": "Bookmark",
+      "description": "Saved resource bookmark owned by a user.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "resourceId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "resourceId", "createdAt"]
+    },
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "User-owned recent resources and workspace display preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "recentResourceIds": { "type": "array", "maxLength": 10 },
+        "compactLayout": { "type": "boolean" },
+        "reducedMotion": { "type": "boolean" },
+        "themeMode": { "type": "string", "enum": ["light", "dark", "system"] },
+        "defaultResourceView": { "type": "string", "enum": ["list", "grid"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "recentResourceIds", "compactLayout", "reducedMotion", "themeMode", "defaultResourceView", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "User-scoped notification item.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "body": { "type": "string", "minLength": 1, "maxLength": 600 },
+        "type": { "type": "string", "enum": ["resource", "assignment", "announcement", "system"] },
+        "refId": { "type": "string", "maxLength": 128 },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "body", "type", "read", "createdAt", "updatedAt"]
+    },
+    "ChatMessageRecord": {
+      "title": "ChatMessageRecord",
+      "description": "Per-user AI assistant message persisted across devices.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "channel": { "type": "string", "enum": ["student", "faculty"] },
+        "role": { "type": "string", "enum": ["user", "assistant"] },
+        "content": { "type": "string", "minLength": 1, "maxLength": 12000 },
+        "persona": { "type": "string", "maxLength": 40 },
+        "model": { "type": "string", "maxLength": 60 },
+        "timestampLabel": { "type": "string", "maxLength": 40 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "channel", "role", "content", "timestampLabel", "createdAt"]
+    },
+    "FacultyInvite": {
+      "title": "FacultyInvite",
+      "description": "Email-based faculty allowlist managed exclusively by the single Super Admin.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "department": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "addedBy": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "displayName", "department", "addedBy", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Verified faculty and administrator registry."
+    },
+    "/facultyAllowlist/{facultyEmail}": {
+      "schema": { "$ref": "#/entities/FacultyInvite" },
+      "description": "Email allowlist granting faculty access; writable only by the single Super Admin."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user account profiles."
+    },
+    "/users/{userId}/assignmentStates/{assignmentId}": {
+      "schema": { "$ref": "#/entities/AssignmentState" },
+      "description": "Per-student assignment completion tracking."
+    },
+    "/users/{userId}/readNotices/{announcementId}": {
+      "schema": { "$ref": "#/entities/ReadNotice" },
+      "description": "Per-user read announcement tracking."
+    },
+    "/appSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/AppSetting" },
+      "description": "Global institutional settings and seed status."
+    },
+    "/branches/{branchId}": {
+      "schema": { "$ref": "#/entities/Branch" },
+      "description": "Academic engineering branches."
+    },
+    "/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/Subject" },
+      "description": "Curriculum subjects."
+    },
+    "/resources/{resourceId}": {
+      "schema": { "$ref": "#/entities/Resource" },
+      "description": "Uploaded and curated study resources."
+    },
+    "/assignments/{assignmentId}": {
+      "schema": { "$ref": "#/entities/Assignment" },
+      "description": "Faculty assignments."
+    },
+    "/assignmentSubmissions/{submissionId}": {
+      "schema": { "$ref": "#/entities/AssignmentSubmission" },
+      "description": "Student PDF submissions for assignments reviewed by faculty."
+    },
+    "/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/Announcement" },
+      "description": "Department and subject announcements."
+    },
+    "/practiceTests/{testId}": {
+      "schema": { "$ref": "#/entities/PracticeTest" },
+      "description": "Practice assessment modules."
+    },
+    "/testAttempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/TestAttempt" },
+      "description": "Student test attempt results."
+    },
+    "/bookmarks/{bookmarkId}": {
+      "schema": { "$ref": "#/entities/Bookmark" },
+      "description": "User resource bookmarks."
+    },
+    "/userProgress/{userId}": {
+      "schema": { "$ref": "#/entities/UserProgress" },
+      "description": "User recent study items and workspace settings."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "User notifications."
+    },
+    "/chatHistory/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessageRecord" },
+      "description": "User-scoped Gemini AI conversation history."
+    }
+  }
+}

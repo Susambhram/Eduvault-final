@@ -1,0 +1,6 @@
+{
+  "name": "EduVault — A Smart Academic Platform",
+  "description": "Architectural academic resource vault, AI study assistant demonstration, practice assessment workspace, and faculty management console for Rajarajeswari College of Engineering (CSE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

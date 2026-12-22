@@ -1,0 +1,133 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --ev-graphite: #151A17;
+    --ev-ivory: #F5F2EA;
+    --ev-surface: #ECE8DE;
+    --ev-surface-elevated: #FAF8F3;
+    --ev-lime: #D4F35E;
+    --ev-forest: #2D5443;
+    --ev-copper: #B8734A;
+    --ev-charcoal: #1E2420;
+    --ev-muted: #626960;
+    --ev-hairline: rgba(21, 26, 23, 0.11);
+    --ev-hairline-strong: rgba(21, 26, 23, 0.22);
+
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .dark {
+    --ev-graphite: #0D110F;
+    --ev-ivory: #121714;
+    --ev-surface: #181E1A;
+    --ev-surface-elevated: #1E2621;
+    --ev-lime: #D7F36B;
+    --ev-forest: #4B856B;
+    --ev-copper: #D68D60;
+    --ev-charcoal: #F2EFE6;
+    --ev-muted: #9BA398;
+    --ev-hairline: rgba(242, 239, 230, 0.12);
+    --ev-hairline-strong: rgba(242, 239, 230, 0.24);
+  }
+
+  html {
+    background-color: var(--ev-ivory);
+    color: var(--ev-charcoal);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--ev-ivory);
+    color: var(--ev-charcoal);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ev-forest);
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible,
+  .dark-surface :focus-visible {
+    outline: 2px solid var(--ev-lime);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle architectural grid */
+.arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 242, 234, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 242, 234, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.arch-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(21, 26, 23, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 26, 23, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Purposeful subtle 3D elevation & tactile feedback */
+.ev-card-lift {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease, box-shadow 180ms ease;
+}
+.ev-card-lift:hover {
+  transform: translateY(-2px);
+}
+.ev-tactile-btn {
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease, border-color 150ms ease;
+}
+.ev-tactile-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* Respect reduced motion globally and via settings toggle */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html.reduced-motion {
+  scroll-behavior: auto;
+}
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
